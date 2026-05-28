@@ -23,7 +23,7 @@ Permite:
 ## Uso
 
 ```bash
-./scripts/ipaddress.sh "AppServiceTest"
+./scripts/ipaddress.sh "AppServiceProd"
 ```
 
 ---
